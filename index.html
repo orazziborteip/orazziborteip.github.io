@@ -1,86 +1,126 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pietro Giovanni Bizzaro - lifelong learner</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <div class="container">
-        <!-- Header Section -->
-        <header>
-            <h1>Pietro Giovanni Bizzaro</h1>
-            <p class="tagline">lifelong learner</p>
-        </header>
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; connect-src 'none'; font-src 'self'; form-action 'self' mailto:; img-src 'self' data:; object-src 'none'; script-src 'self'; style-src 'self'">
+    <meta name="referrer" content="no-referrer">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Informazioni, supporto e policy ufficiali di Vinoteca.">
+    <link rel="canonical" href="https://orazziborteip.github.io/">
+    <link rel="stylesheet" href="/assets/styles.css">
+    <title>Vinoteca — Il tuo diario del vino</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenuto">Vai al contenuto</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="/" aria-label="Vinoteca, pagina iniziale">
+          <span class="brand-mark" aria-hidden="true">V</span>
+          Vinoteca
+        </a>
+        <nav class="site-nav" aria-label="Navigazione principale">
+          <ul>
+            <li><a href="/" aria-current="page">Informazioni</a></li>
+            <li><a href="/support/">Supporto</a></li>
+            <li><a href="/responsible-consumption/">Consumo responsabile</a></li>
+            <li><a href="/privacy/">Privacy</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="contenuto" class="page-shell">
+      <section class="hero" aria-labelledby="titolo">
+        <div>
+          <p class="eyebrow">Diario personale · Catalogo per serie</p>
+          <h1 id="titolo">Ricorda ogni calice, scopri il tuo gusto.</h1>
+          <p class="lede">
+            Vinoteca aiuta a cercare vini, salvarli per dopo e registrare
+            l’annata realmente assaggiata. Nessun acquisto: solo memoria,
+            scoperta e conversazioni consapevoli.
+          </p>
+          <div class="actions">
+            <a class="button" href="/support/">Ricevi assistenza</a>
+            <a class="button button-secondary" href="/privacy/">Come trattiamo i dati</a>
+          </div>
+        </div>
+        <aside class="card" aria-labelledby="principio">
+          <p class="eyebrow">Il principio</p>
+          <h2 id="principio">Serie prima, annata quando conta.</h2>
+          <p>
+            Cerca il vino come identità unica. Quando lo assaggi, scegli
+            l’annata o NV e annota la tua esperienza.
+          </p>
+        </aside>
+      </section>
 
-        <!-- Bio -->
-        <section class="quotes">
-            <blockquote>
-                <p>Short bio</p>
-            </blockquote>
-            <blockquote>
-                <p>I am a researcher at FBK’s Digital Commons Lab in Trento and a PhD student at the University of Trento. With a law degree from Bocconi, I work on making AI and data rules fair and practical.</p>
-            </blockquote>
-            </blockquote>
-                <p>I aim to help entities handle data protection and govenrance, researching how tech can follow the law without slowing down innovation.</p>          
-        </section>
+      <section aria-labelledby="cosa-puoi-fare">
+        <h2 id="cosa-puoi-fare">Un posto tranquillo per il vino</h2>
+        <div class="grid grid-3">
+          <article class="card">
+            <p class="eyebrow">Scopri</p>
+            <h3>Un catalogo, niente duplicati</h3>
+            <p>
+              Ogni scheda riunisce le annate disponibili, i rating pubblici e
+              le esperienze della community.
+            </p>
+          </article>
+          <article class="card">
+            <p class="eyebrow">Ricorda</p>
+            <h3>Il diario è tuo</h3>
+            <p>
+              Annata, data, voto e note. Decidi tu se una voce resta privata o
+              può essere condivisa.
+            </p>
+          </article>
+          <article class="card">
+            <p class="eyebrow">Scegli</p>
+            <h3>Da provare, senza pressione</h3>
+            <p>
+              Salva una serie senza dover scegliere in anticipo una vendemmia
+              che non hai ancora incontrato.
+            </p>
+          </article>
+        </div>
+      </section>
 
-        <!-- Bookshelf Section -->
-        <section class="bookshelf">
-            <h2>Bookshelf</h2>
-            <div class="book-list">
-                <p><a href="link-to-book-or-paper">Title of Book/Paper (Year)</a></p>
-                <p><a href="link-to-book-or-paper">Another Title (Year)</a></p>
-                <p><a href="link-to-book-or-paper">Classic Paper Title (Year)</a></p>
-            </div>
-        </section>
-
-        <!-- Work/Publications Section -->
-        <section class="publications">
-            <h2>Research & Publications</h2>
-            <div class="links">
-                <!--<a href="https://github.com/yourusername">GitHub</a>| -->
-                <a href="https://scholar.google.com/citations?hl=en&user=_FbCnLwAAAAJ">Google Scholar</a> | 
-                <a href="https://semanticscholar.org/yourprofile">Semantic Scholar</a>
-            </div>
-
-            <div class="paper">
-                <h3>The false promise of individual digital sovereignty in Europe: Comparing artificial intelligence and data regulations in China and the European Union</h3>
-                <p class="venue">Policy & Internet 2024</p>
-                <p class="authors">Riccardo Nanni, Pietro Giovanni Bizzaro, Maurizio Napolitano</p>
-                <div class="paper-links">
-                    <a href="https://onlinelibrary.wiley.com/doi/full/10.1002/poi3.424">paper link</a>
-                </div>
-            </div>
-
-           <div class="paper">
-                <h3>Annotation and classification of relevant clauses in terms-and-conditions contracts</h3>
-                <p class="venue">Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING 2024)</p>
-                <p class="authors">Pietro Giovanni Bizzaro, Elena Della Valentina, Maurizio Napolitano, Nadia Mana, Massimo Zancanaro</p>
-                <div class="paper-links">
-                    <a href="https://aclanthology.org/2024.lrec-main.108/">paper link</a>
-                </div>
-            </div>
-
-            <div class="paper">
-                <h3>A canvas to design and deploy ethical artificial intelligence for public administrations. The experience of the Autonomous Province of Trento, Italy</h3>
-                <p class="venue">SSRN 2024 (preprint)</p>
-                <p class="authors">Pietro Giovanni Bizzaro, Riccardo Nanni, Maurizio Napolitano</p>
-                <div class="paper-links">
-                    <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4819535">paper link</a>
-                </div>
-              </div>
-
-              <!--<div class="paper">
-                <h3>Another Paper Title</h3>
-                <p class="venue">Conference/Journal</p>
-                <p class="authors">Authors list</p>
-                <div class="paper-links">
-                    <a href="https://aclanthology.org/2024.lrec-main.108/">paper link</a>
-                </div> -->
-            </div>
-        </section>
-    </div>
-</body>
+      <section class="grid grid-2" aria-label="Sicurezza e community">
+        <article class="card">
+          <p class="eyebrow">Solo maggiorenni</p>
+          <h2>Il vino richiede responsabilità</h2>
+          <p>
+            Vinoteca è destinata esclusivamente a persone che hanno compiuto
+            18 anni. Non incentiva il consumo e non sostituisce indicazioni
+            mediche.
+          </p>
+          <a href="/responsible-consumption/">Leggi i principi di consumo responsabile</a>
+        </article>
+        <article class="card">
+          <p class="eyebrow">Rispetto</p>
+          <h2>Esperienze, non competizioni</h2>
+          <p>
+            Opinioni sincere, linguaggio rispettoso e nessuna molestia. Le
+            segnalazioni vengono esaminate secondo regole trasparenti.
+          </p>
+          <a href="/community-guidelines/">Consulta le linee guida della community</a>
+        </article>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p class="footer-note">
+          Vinoteca è un diario e catalogo informativo per maggiorenni. Bevi
+          responsabilmente; non guidare dopo aver bevuto.
+        </p>
+        <nav aria-label="Informazioni legali">
+          <ul class="footer-links">
+            <li><a href="/terms/">Termini</a></li>
+            <li><a href="/privacy/">Privacy</a></li>
+            <li><a href="/community-guidelines/">Community</a></li>
+            <li><a href="/account-deletion/">Elimina account</a></li>
+            <li><a href="mailto:pietrobizzaro@gmail.com">Contatti</a></li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+  </body>
 </html>

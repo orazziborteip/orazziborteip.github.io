@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; connect-src 'none'; font-src 'self'; form-action 'self' mailto:; img-src 'self' data:; object-src 'none'; script-src 'self'; style-src 'self'">
+    <meta name="referrer" content="no-referrer">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Completa in modo sicuro l’accesso a Vinoteca.">
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <link rel="canonical" href="https://orazziborteip.github.io/auth/callback/">
+    <link rel="stylesheet" href="/assets/styles.css">
+    <script src="/assets/auth-callback.js" defer></script>
+    <title>Completa l’accesso — Vinoteca</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenuto">Vai al contenuto</a>
+    <header class="site-header"><div class="header-inner"><a class="brand" href="/" aria-label="Vinoteca, pagina iniziale"><span class="brand-mark" aria-hidden="true">V</span>Vinoteca</a></div></header>
+    <main id="contenuto" class="page-shell">
+      <section class="card status-panel" aria-labelledby="titolo">
+        <div class="status-icon" aria-hidden="true">✓</div>
+        <p class="eyebrow">Accesso protetto</p>
+        <h1 id="titolo">Torna a Vinoteca</h1>
+        <p data-callback-status role="status">
+          Preparazione del collegamento sicuro in corso…
+        </p>
+        <div class="actions">
+          <a class="button" href="/" data-open-app aria-disabled="true">Apri Vinoteca</a>
+          <a class="button button-secondary" href="/support/">Serve aiuto?</a>
+        </div>
+        <p class="meta">
+          Non condividere questa pagina o il collegamento ricevuto via email.
+          Vinoteca non ti chiederà mai il codice di accesso.
+        </p>
+        <noscript>
+          <p class="notice">
+            JavaScript è disattivato. Riapri il collegamento direttamente sul
+            dispositivo con Vinoteca installata oppure contatta il supporto.
+          </p>
+        </noscript>
+      </section>
+    </main>
+    <footer class="site-footer"><div class="footer-inner"><p class="footer-note">Il codice PKCE viene completato dall’app; questa pagina non invia credenziali a terzi.</p><nav aria-label="Informazioni legali"><ul class="footer-links"><li><a href="/privacy/">Privacy</a></li><li><a href="/support/">Supporto</a></li></ul></nav></div></footer>
+  </body>
+</html>

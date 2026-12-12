@@ -1,0 +1,34 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": [
+          "ABCDE12345.com.vinoteca.mobile",
+          "ABCDE12345.com.vinoteca.mobile.staging"
+        ],
+        "components": [
+          {
+            "/": "/auth/callback*",
+            "comment": "Supabase Auth PKCE callback"
+          },
+          {
+            "/": "/wines/series/*",
+            "comment": "Public wine-series links"
+          },
+          {
+            "/": "/account-deletion/*",
+            "exclude": true,
+            "comment": "Legal account-deletion page remains on the web"
+          }
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "ABCDE12345.com.vinoteca.mobile",
+      "ABCDE12345.com.vinoteca.mobile.staging"
+    ]
+  }
+}
