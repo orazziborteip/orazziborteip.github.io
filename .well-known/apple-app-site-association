@@ -12,6 +12,10 @@
             "comment": "Supabase Auth PKCE callback"
           },
           {
+            "/": "/auth/callback",
+            "comment": "Callback used by existing staging builds"
+          },
+          {
             "/": "/wines/series/*",
             "comment": "Public wine-series links"
           },
