@@ -4,13 +4,41 @@
     <meta charset="utf-8">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; connect-src 'none'; font-src 'self'; form-action 'self' mailto:; img-src 'self' data:; object-src 'none'; script-src 'self'; style-src 'self'">
     <meta name="referrer" content="no-referrer">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Informazioni, supporto e policy ufficiali di Vinoteca.">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="description" content="Vinoteca è il diario del vino per iPhone: ricorda ogni calice con annata e voto, scopri cosa bevono gli altri e disegna il tuo passaporto del gusto.">
+    <meta name="theme-color" content="#f0ede6" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#1d1821" media="(prefers-color-scheme: dark)">
     <link rel="canonical" href="https://orazziborteip.github.io/">
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="preload" href="/assets/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/assets/styles.css">
     <title>Vinoteca — Il tuo diario del vino</title>
   </head>
-  <body>
+  <body class="home">
+    <svg class="sprite" aria-hidden="true">
+      <defs>
+        <clipPath id="coppa"><path d="M5 3h22c0 9-3 17-11 18C8 20 5 12 5 3z"/></clipPath>
+        <clipPath id="flute"><path d="M9 2h14c0 10-2 20-7 21C11 22 9 12 9 2z"/></clipPath>
+      </defs>
+      <symbol id="calice" viewBox="0 0 32 44">
+        <rect x="0" y="9" width="32" height="14" fill="currentColor" clip-path="url(#coppa)"/>
+        <path d="M5 3h22c0 9-3 17-11 18C8 20 5 12 5 3zM16 21v15M9 40h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="calice-mezzo" viewBox="0 0 32 44">
+        <rect x="0" y="9" width="16" height="14" fill="currentColor" clip-path="url(#coppa)"/>
+        <path d="M5 3h22c0 9-3 17-11 18C8 20 5 12 5 3zM16 21v15M9 40h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="calice-vuoto" viewBox="0 0 32 44">
+        <path d="M5 3h22c0 9-3 17-11 18C8 20 5 12 5 3zM16 21v15M9 40h14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".45"/>
+      </symbol>
+      <symbol id="flute-pieno" viewBox="0 0 32 44">
+        <rect x="0" y="7" width="32" height="17" fill="currentColor" clip-path="url(#flute)"/>
+        <circle cx="14" cy="13" r="1.2" fill="#fff" opacity=".7"/><circle cx="18" cy="17" r="1" fill="#fff" opacity=".7"/>
+        <path d="M9 2h14c0 10-2 20-7 21C11 22 9 12 9 2zM16 23v13M10 40h12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+    </svg>
+
     <a class="skip-link" href="#contenuto">Vai al contenuto</a>
     <header class="site-header">
       <div class="header-inner">
@@ -28,83 +56,144 @@
         </nav>
       </div>
     </header>
-    <main id="contenuto" class="page-shell">
-      <section class="hero" aria-labelledby="titolo">
-        <div>
-          <p class="eyebrow">Diario personale · Catalogo per serie</p>
-          <h1 id="titolo">Ricorda ogni calice, scopri il tuo gusto.</h1>
-          <p class="lede">
-            Vinoteca aiuta a cercare vini, salvarli per dopo e registrare
-            l’annata realmente assaggiata. Nessun acquisto: solo memoria,
-            scoperta e conversazioni consapevoli.
-          </p>
-          <div class="actions">
-            <a class="button" href="/support/">Ricevi assistenza</a>
-            <a class="button button-secondary" href="/privacy/">Come trattiamo i dati</a>
+
+    <main id="contenuto">
+      <section class="band" aria-labelledby="titolo">
+        <div class="hero">
+          <div>
+            <p class="badge">Beta su invito per iPhone</p>
+            <h1 id="titolo">Ricorda ogni calice, scopri il tuo gusto.</h1>
+            <p class="lede">
+              Vinoteca è il diario del vino che tieni in tasca. Segni annata e
+              voto in pochi secondi, ritrovi cosa ti è piaciuto e scopri cosa
+              stanno assaggiando gli altri. Niente vendite, niente classifiche
+              da scalare: solo memoria e curiosità.
+            </p>
+            <div class="actions">
+              <a class="button" href="/support/">Scrivici</a>
+              <a class="button button-secondary" href="/privacy/">Come trattiamo i dati</a>
+            </div>
           </div>
-        </div>
-        <aside class="card" aria-labelledby="principio">
-          <p class="eyebrow">Il principio</p>
-          <h2 id="principio">Serie prima, annata quando conta.</h2>
-          <p>
-            Cerca il vino come identità unica. Quando lo assaggi, scegli
-            l’annata o NV e annota la tua esperienza.
-          </p>
-        </aside>
-      </section>
-
-      <section aria-labelledby="cosa-puoi-fare">
-        <h2 id="cosa-puoi-fare">Un posto tranquillo per il vino</h2>
-        <div class="grid grid-3">
-          <article class="card">
-            <p class="eyebrow">Scopri</p>
-            <h3>Un catalogo, niente duplicati</h3>
-            <p>
-              Ogni scheda riunisce le annate disponibili, i rating pubblici e
-              le esperienze della community.
-            </p>
-          </article>
-          <article class="card">
-            <p class="eyebrow">Ricorda</p>
-            <h3>Il diario è tuo</h3>
-            <p>
-              Annata, data, voto e note. Decidi tu se una voce resta privata o
-              può essere condivisa.
-            </p>
-          </article>
-          <article class="card">
-            <p class="eyebrow">Scegli</p>
-            <h3>Da provare, senza pressione</h3>
-            <p>
-              Salva una serie senza dover scegliere in anticipo una vendemmia
-              che non hai ancora incontrato.
-            </p>
-          </article>
+          <figure class="hero-art">
+            <img src="/assets/vinoteca-paesaggio.jpg" width="1024" height="1024" alt="Tre colline di filari disegnate come impronte di vino su carta avorio: bianco ambra in fondo, rosato al centro, granato davanti.">
+          </figure>
         </div>
       </section>
 
-      <section class="grid grid-2" aria-label="Sicurezza e community">
-        <article class="card">
-          <p class="eyebrow">Solo maggiorenni</p>
-          <h2>Il vino richiede responsabilità</h2>
-          <p>
-            Vinoteca è destinata esclusivamente a persone che hanno compiuto
-            18 anni. Non incentiva il consumo e non sostituisce indicazioni
-            mediche.
+      <section class="band cellar" aria-labelledby="cantina">
+        <div class="section-head">
+          <p class="eyebrow">Una scheda per ogni vino</p>
+          <h2 id="cantina">Ogni vino ha il suo poster.</h2>
+          <p class="lede">
+            Il catalogo raccoglie i vini di Italia e Francia in una sola scheda
+            ciascuno, con produttore, territorio, denominazione e vitigni.
+            L’annata la scegli quando lo assaggi, e diventa il filtro con cui
+            leggere voti e commenti.
           </p>
-          <a href="/responsible-consumption/">Leggi i principi di consumo responsabile</a>
-        </article>
-        <article class="card">
-          <p class="eyebrow">Rispetto</p>
-          <h2>Esperienze, non competizioni</h2>
-          <p>
-            Opinioni sincere, linguaggio rispettoso e nessuna molestia. Le
-            segnalazioni vengono esaminate secondo regole trasparenti.
-          </p>
-          <a href="/community-guidelines/">Consulta le linee guida della community</a>
-        </article>
+        </div>
+        <ul class="posters" aria-label="Gli stili del catalogo">
+          <li><figure class="poster rosso"><svg viewBox="0 0 32 44" aria-hidden="true"><use href="#calice"/></svg><figcaption>Rosso</figcaption></figure></li>
+          <li><figure class="poster bianco"><svg viewBox="0 0 32 44" aria-hidden="true"><use href="#calice"/></svg><figcaption>Bianco</figcaption></figure></li>
+          <li><figure class="poster bollicine"><svg viewBox="0 0 32 44" aria-hidden="true"><use href="#flute-pieno"/></svg><figcaption>Bollicine</figcaption></figure></li>
+          <li><figure class="poster rosato"><svg viewBox="0 0 32 44" aria-hidden="true"><use href="#calice"/></svg><figcaption>Rosato</figcaption></figure></li>
+          <li><figure class="poster macerato"><svg viewBox="0 0 32 44" aria-hidden="true"><use href="#calice"/></svg><figcaption>Macerato</figcaption></figure></li>
+        </ul>
+      </section>
+
+      <section class="band" aria-labelledby="come-funziona">
+        <div class="section-head">
+          <p class="eyebrow">Come funziona</p>
+          <h2 id="come-funziona">Tre gesti, nessuna fatica.</h2>
+        </div>
+        <div class="features">
+          <article class="card feature">
+            <div class="demo" aria-hidden="true">
+              <div class="calici">
+                <svg viewBox="0 0 32 44"><use href="#calice"/></svg>
+                <svg viewBox="0 0 32 44"><use href="#calice"/></svg>
+                <svg viewBox="0 0 32 44"><use href="#calice"/></svg>
+                <svg viewBox="0 0 32 44"><use href="#calice-mezzo"/></svg>
+                <svg viewBox="0 0 32 44"><use href="#calice-vuoto"/></svg>
+              </div>
+              <span class="calici-label">3,5 calici · annata 2019</span>
+            </div>
+            <h3>Ho bevuto</h3>
+            <p>
+              Cerchi il vino, scegli l’annata e dai un voto da mezzo a cinque
+              calici. La nota è facoltativa, la data è già oggi.
+            </p>
+          </article>
+          <article class="card feature">
+            <div class="demo" aria-hidden="true">
+              <div class="chips">
+                <span class="chip on">Tutte</span>
+                <span class="chip">2021</span>
+                <span class="chip">2019</span>
+                <span class="chip">2016</span>
+                <span class="chip">NV</span>
+              </div>
+            </div>
+            <h3>Oggi e Cerca</h3>
+            <p>
+              Gli assaggi pubblici della community, i vini più votati della
+              settimana e una lista “Da provare” per quando sei in enoteca.
+            </p>
+          </article>
+          <article class="card feature">
+            <div class="demo">
+              <div class="stats" aria-hidden="true">
+                <div><b>48</b><span>assaggi</span></div>
+                <div><b>3,8</b><span>media</span></div>
+                <div><b>12</b><span>regioni</span></div>
+              </div>
+              <p class="sample">Numeri di esempio</p>
+            </div>
+            <h3>Passaporto del gusto</h3>
+            <p>
+              Il profilo mostra come voti, gli stili, le regioni e i vitigni che
+              torni a cercare, e i tuoi quattro preferiti.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="band tight" aria-label="Principi">
+        <div class="principles">
+          <article class="card principle">
+            <span class="seal" aria-hidden="true">18+</span>
+            <div>
+              <h2>Solo per maggiorenni</h2>
+              <p>
+                Vinoteca è pensata per chi ha compiuto 18 anni. Racconta il vino,
+                non spinge a berne di più e non sostituisce indicazioni mediche.
+              </p>
+              <a href="/responsible-consumption/">Consumo responsabile</a>
+            </div>
+          </article>
+          <article class="card principle">
+            <span class="seal" aria-hidden="true"><svg viewBox="0 0 32 44"><use href="#calice"/></svg></span>
+            <div>
+              <h2>Esperienze, non gare</h2>
+              <p>
+                Opinioni sincere e toni rispettosi. Decidi tu se un assaggio è
+                pubblico o privato, e le segnalazioni seguono regole chiare.
+              </p>
+              <a href="/community-guidelines/">Linee guida della community</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="band closing tight" aria-labelledby="aiuto">
+        <h2 id="aiuto">Hai una domanda o vuoi provare la beta?</h2>
+        <p class="lede">Scrivici: risponde una persona, non un bot.</p>
+        <div class="actions">
+          <a class="button" href="/support/">Vai al supporto</a>
+          <a class="button button-secondary" href="/account-deletion/">Eliminare l’account</a>
+        </div>
       </section>
     </main>
+
     <footer class="site-footer">
       <div class="footer-inner">
         <p class="footer-note">
