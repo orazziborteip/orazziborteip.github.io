@@ -4,12 +4,11 @@
     "details": [
       {
         "appIDs": [
-          "ABCDE12345.com.vinoteca.mobile",
-          "ABCDE12345.com.vinoteca.mobile.staging"
+          "6NNH7RN5FP.com.vinoteca.mobile.staging"
         ],
         "components": [
           {
-            "/": "/auth/callback*",
+            "/": "/auth/callback/",
             "comment": "Supabase Auth PKCE callback"
           },
           {
@@ -23,12 +22,6 @@
           }
         ]
       }
-    ]
-  },
-  "webcredentials": {
-    "apps": [
-      "ABCDE12345.com.vinoteca.mobile",
-      "ABCDE12345.com.vinoteca.mobile.staging"
     ]
   }
 }
